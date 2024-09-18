@@ -1,6 +1,6 @@
 Welcome to the Ripes-RISC-V wiki!
 
-|   |   |   |
+| formel | forklaring | eksempel |
 |---|---|---|
 | add rd, rs1, rs2 | addisjon verdiene i registre `rs1 + rs2` som lagres i et målregister `rd` | add t0, a0, a1 |
 | addi rd, rs1, imm | addisjon mellom verdien i et register `rs1` og en konstant/ummidelbar verdi `imm` som lagres i et målregister `rd` | addi x5, x0, 1 |
