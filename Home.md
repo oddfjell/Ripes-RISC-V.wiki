@@ -11,13 +11,8 @@ Welcome to the Ripes-RISC-V wiki!
 | bne rs1, rs2, label | `Branch if Not Equal` | Hvis innholdet i registrene er `rs1 != rs2`, hopp til etiketten/adressen `label` | bne x5, x6, LeggSammen |
 | blt rs1, rs2, label | `Branch if Less Than` (signed) | Hvis innholdet i registrene er `rs1 < rs2`, hopp til etiketten/adressen `label` | blt x5, x6, LeggSammen |
 | bltu rs1, rs2, label | `Branch if Less Than` (unsigned) | Hvis innholdet i registrene er `rs1 < rs2`, hopp til etiketten/adressen `label` | bltu x5, x6, LeggSammen |
-
-| bge rs1, rs2, label | `Branch if Greater Than or Equal` (signed) | Hvis innholdet i registrene er `rs1 >= rs2`, hopp til etiketten/adressen `label` | beq x5, x6, LeggSammen |
-
-| bltu rs1, rs2, label | `Branch if Less Than` (unsigned) | Hvis innholdet i registrene er `rs1 < rs2`, hopp til etiketten/adressen `label` | beq x5, x6, LeggSammen |
-| bge rs1, rs2, label | `Branch if Greater Than or Equal` (unsigned) | Hvis innholdet i registrene er `rs1 >= rs2`, hopp til etiketten/adressen `label` | beq x5, x6, LeggSammen |
-
-
+| bge rs1, rs2, label | `Branch if Greater Than or Equal` (signed) | Hvis innholdet i registrene er `rs1 >= rs2`, hopp til etiketten/adressen `label` | bge x5, x6, LeggSammen |
+| bgeu rs1, rs2, label | `Branch if Greater Than or Equal` (unsigned) | Hvis innholdet i registrene er `rs1 >= rs2`, hopp til etiketten/adressen `label` | bgeu x5, x6, LeggSammen |
 |---|---|---|---|
 | jal rd, label | `Jump and Link` | Utfører et hopp til en spesifisert etiketr/adresse `label` og lagrerreturadressen i et register `rd`. `x0` som returadresse betyr at ingen retur lagres | jal x0, Slutt | 
 | j label | `Jump` | Utfører et hopp til en spesifisert etiketr/adresse `label` | j x0 | 
