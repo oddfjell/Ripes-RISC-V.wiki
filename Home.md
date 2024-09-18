@@ -7,7 +7,4 @@ Welcome to the Ripes-RISC-V wiki!
 | beq rs1, rs2, label | Hvis innholdet i registrene `rs1 & rs2` er like, hopp til etiketten/adressen `label` | beq x5, x6, LeggSammen |
 | sub rd, rs1, rs2 | subtraherer verdiene i registre `rs1 - rs2` som lagres i et målregister `rd` | sub x9, x7, x8 |
 | jal rd, label | Utfører et hopp til en spesifisert etiketr/adresse `label` og lagrerreturadressen i et register `rd`. `x0` som returadresse betyr at ingen retur lagres | jal x0, Slutt | 
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| nop  | no operation | nop EVT addi x0, x0, 0|
