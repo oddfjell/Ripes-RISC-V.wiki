@@ -18,3 +18,8 @@ Welcome to the Ripes-RISC-V wiki!
 | j label | `Jump` | Utfører et hopp til en spesifisert etiketr/adresse `label` | j x0 | 
 |---|---|---|---|
 | nop  | `No Operation` | no operation | nop EVT addi x0, x0, 0|
+
+Etikette def:<br>
+LeggSammen: <br>
+&nbsp;&nbsp;&nbsp;&nbsp; add x9, x7, x8
+
