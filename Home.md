@@ -21,5 +21,6 @@ Welcome to the Ripes-RISC-V wiki!
 
 Etikette def:<br>
 LeggSammen: <br>
-&nbsp;&nbsp;&nbsp;&nbsp; add x9, x7, x8
+&nbsp;&nbsp;&nbsp;&nbsp; add x9, x7, x8 <br>
+slt...
 
