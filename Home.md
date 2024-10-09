@@ -6,6 +6,7 @@ Welcome to the Ripes-RISC-V wiki!
 | addi rd, rs1, imm | `Add Immediate` | addisjon mellom verdien i et register `rs1` og en konstant/ummidelbar verdi `imm` som lagres i et målregister `rd` | addi x5, x0, 1 |
 | sub rd, rs1, rs2 | `Subtract` | subtraherer verdiene i registre `rs1 - rs2` som lagres i et målregister `rd` | sub x9, x7, x8 |
 | mv rd, rs | `Move` | Kopierer verdien fra et register `rs` til et annet register `rd` | mv a0, a1 EVT addi rd, rs, 0|
+| li rd, imm | `Load Immediate` | Laster en umiddelbar verdi `imm` direkte inn i et register `rd` | li a0, 5 |
 |---|---|---|---|
 | beq rs1, rs2, label | `Branch if Equal` | Hvis innholdet i registrene er `rs1 = rs2`, hopp til etiketten/adressen `label` | beq x5, x6, LeggSammen |
 | bne rs1, rs2, label | `Branch if Not Equal` | Hvis innholdet i registrene er `rs1 != rs2`, hopp til etiketten/adressen `label` | bne x5, x6, LeggSammen |
