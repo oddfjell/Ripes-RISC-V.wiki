@@ -19,6 +19,16 @@ Welcome to the Ripes-RISC-V wiki!
 | j label | `Jump` | Utfører et hopp til en spesifisert etiketr/adresse `label` | j x0 | 
 |---|---|---|---|
 | nop  | `No Operation` | no operation | nop EVT addi x0, x0, 0|
+|---|---|---|---|
+| mul rd, rs1, rs2 | `Multiply` | Multipliserer verdiene i registre `rs1` og `rs2` og lagrer resultatet i `rd` | mul t0, a0, a0 |
+| sw rs2, offset(rs1) | `Store Word` | Lagrer verdien i register `rs2` til minneadressen `rs1` + `offset` | sw ra, 0(sp) |
+| lw rd, offset(rs1) | `Load Word` | Leser en verdi fra minneadressen `rs1` + `offset` og lagrer i `rd` | lw a7, test_mode |
+| slli rd, rs1, shamt | `Shift Left Logical` | Flytter bitene i `rs1` til venstre med antall `shamt` og lagrer resultatet i `rd` | slli t0, a0, 16 |
+| srli rd, rs1, shamt | `Shift Right Logical` | Flytter bitene i `rs1` til `høyre med antall `shamt` og lagrer resultatet i `rd` | srli t1, a0, 16 |
+| or rd, rs1, rs2 | `Logical OR` | Utfører en bitvis OR-operasjon mellom `rs1` og `rs2`, lagrer resultatet i `rd` | or a0, t0, t1 |
+| and rd, rs1, rs2 | `Logical AND` | Utfører en bitvis AND-operasjon mellom `rs1` og `rs2`, lagrer resultatet i `rd` | and a0, a0, t0 |
+| ecall | `Environment Call` | Utfører en systemkall basert på verdien i `a7` (brukes her for å skrive til skjermen) | ecall |
+| --- | --- | --- | --- |
 
 Etikette def:<br>
 LeggSammen: <br>
